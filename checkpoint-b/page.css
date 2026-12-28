@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+  margin: 0;
+  padding: 32px;
+}
+
+.page {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.entry {
+  padding: 14px 16px;
+  color: #1f2937;
+  background-color: #ffffff;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  list-style: none;
+}
+
+button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
