@@ -25,4 +25,3 @@ export function start() {
   });
 }
 
-start();
