@@ -49,6 +49,3 @@ export function wireButtons() {
 }
 
 wireButtons();
-
-// Connect the page's buttons when the module loads in the browser.
-wireButtons();
