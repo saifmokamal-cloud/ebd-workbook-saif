@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-labelledby="title desc">
+  <title id="title">Campus stationery shelf</title>
+  <desc id="desc">A friendly illustration of notebooks, pens and a desk lamp.</desc>
+  <rect width="640" height="280" rx="24" fill="#eaf0f8"/>
+  <rect x="54" y="202" width="532" height="18" rx="9" fill="#64748b"/>
+  <rect x="92" y="74" width="132" height="128" rx="9" fill="#2563eb"/>
+  <rect x="105" y="61" width="132" height="141" rx="9" fill="#f8fafc" stroke="#1e3a8a" stroke-width="5"/>
+  <path d="M171 64v135" stroke="#93c5fd" stroke-width="7"/>
+  <path d="M123 91h33M123 108h33M123 125h33" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+  <rect x="255" y="106" width="44" height="96" rx="8" fill="#f59e0b"/>
+  <rect x="315" y="91" width="44" height="111" rx="8" fill="#ef4444"/>
+  <rect x="375" y="118" width="44" height="84" rx="8" fill="#10b981"/>
+  <path d="M471 67l-34 93h68z" fill="#facc15" stroke="#92400e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M471 160v42M448 202h47" stroke="#92400e" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="523" cy="89" r="18" fill="#f97316"/>
+</svg>
